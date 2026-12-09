@@ -1,0 +1,13 @@
+name: GokturkRaporDuyuruPaper
+version: 1.0.0
+main: com.gokturk.raporduyuru.GokturkRaporDuyuruPlugin
+api-version: '1.21.11'
+author: Gokturk
+commands:
+  report:
+    description: Bir oyuncuyu yetkililere raporlar.
+    usage: /report <oyuncu> <sebep>
+  duyuru:
+    description: Sunucu genelinde duyuru gecer (OP).
+    usage: /duyuru <mesaj>
+    
